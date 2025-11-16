@@ -1,0 +1,9 @@
+/.vs
+/.vscode
+
+/RandomLib
+/x64
+
+RandomLib.vcxproj.user
+
+Client.cpp
